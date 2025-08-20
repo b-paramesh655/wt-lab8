@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cssevents.css">
+</head>
+<body   onload="alert('Page loaded successfully!');"  onresize="alert('dont resize')"   id="body" >
+    <div class="container1">
+        <div> 
+            <h1 id="head"   oncopy="alert('privacy')" onclick="myfunction3()">HTML Events</h1>
+            <p draggable="true" ondrag="alert('dont drag man')" id="para" ondblclick="myfunction4()">Events are actions that occur in the browser, such as clicking a button or submitting a form. You can use JavaScript to respond to these events.</p>
+            <p id="para1" onmousemove="myfunction5()">In this example, we will demonstrate how to handle form events using JavaScript.</p> 
+        </div>
+        <form id="form1" onmouseover="myfunction6()" onsubmit="myfunction()" onreset="myfunction1()" onsearch="myfunction2()">
+            <h2>Form Events</h2>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" onkeydown="this.style.color='blue'"    oninvalid="alert('you must fill out the name')"  oninput="this.style.color='red'" onfocus="this.style.backgroundColor='lightyellow'" onblur="this.style.backgroundColor='white'">
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" onkeydown="this.style.color='blue'" oninvalid="alert('you must fill out the email')" oninput="this.style.color='red'"   onfocus="this.style.backgroundColor='lightyellow'" onblur="this.style.backgroundColor='white'">
+            <br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+        <script src="htmlevents.js"></script>
+    </div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="output" style="text-align: center;">
+        <div>
+            <button onclick="myfunction()">click date</button>
+            <p id="para"></p>
+        </div>
+    <form id="myForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">  
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+        </div>
+        <script>
+            let f=document.getElementById("myForm");
+            function onload(event)
+            {
+                event.preventDefault();
+                alert("Page is loaded");
+            }
+f.addEventListener("submit", function(event) {
+    if(document.getElementById("name").value===""||document.getElementById("email").value===""){
+        alert("all fields must be required");
+        return false;
+    }
+    alert("Form submitted successfully!");
+    //event.preventDefault();
+});
+f.addEventListener("keydown",function(event){
+    document.getElementById("name").style.color="red";
+});
+function myfunction() {
+    document.getElementById("para").innerHTML = Date();
+}
+        </script>
+</body>
+</html>
